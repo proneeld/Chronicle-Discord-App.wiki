@@ -1,0 +1,13 @@
+Welcome to the Chronicle-Discord-App wiki!
+
+# About the Bot
+## How it came to be
+Chronicle is a Discord bot made by [Proneel Das](https://github.com/proneeld), and was originally intended to be focused on Valorant, specifically on the game mode called "Premier", which is a tournament game mode focused on playing with one squad throughout the season. I wanted to make a bot to be able to get the results of my team's premier games and post them on Discord, but while working on it, I realized that Riot Games, the developer of Valorant, does not give out API keys for Valorant if it's for personal use. Still determined to make my first web app, which can be useful for me and my friends, I shifted my focus from posting our game history to scheduling meetings for our Premier games, since almost always someone on our team is late to the Voice Channel. Upon finishing this command, a friend recommended that I make something for the Valorant Champions Tour (VCT) Tier 1 scene, which is the global competitive esports tournament for Valorant. I looked into it and realized that doing this would be my first time using any type of API, so I learned how they work and was able to build commands that got information relating to regions and current/past/upcoming games. However, at this time, it only supported using the old way of using commands, by using a prefix such as "!" before the command. This didn't allow the user to see the required or optional arguments of a command, so I switched it over to slash commands, which made the user experience infinitely better. Finally, I came up with probably the hardest idea yet: a gambling command for VCT Tier 1 games. After researching databases, automatic API calls, Discord buttons, and more, I was finally able to get a working command, even though it uses an on-disk SQLite database.
+
+## Features
+* Be able to schedule meetings in a Discord Voice Channel, allowing you to tag participants and automatically give a 5-minute reminder to the mentioned participants
+* Assign warnings to users who are not in the specified voice channel on the specified day and time, be able to view the warnings of the people in the server, and reset the warnings (admin only)
+* Get information about the Valorant Champions Tour (VCT) Tier 1 scene, such as rankings by region and live/past/upcoming games
+* Gamble on VCT Tier 1 games using fake money, allowing for a 2x payout if you win and nothing if you lose. Also gives out daily money if a user goes below a certain amount to make it more forgiving
+
+## Videos and Screenshots
